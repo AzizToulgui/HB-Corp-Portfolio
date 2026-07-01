@@ -44,13 +44,6 @@ export default function Navbar() {
           ))}
         </div>
 
-        <a
-          href="#contact"
-          className="hidden md:flex items-center gap-2 text-xs font-semibold tracking-[0.2em] uppercase border border-primary text-primary px-5 py-2.5 hover:bg-primary hover:text-background transition-all duration-200"
-        >
-          Start a Project
-        </a>
-
         <button
           className="md:hidden text-foreground p-1"
           onClick={() => setOpen(!open)}

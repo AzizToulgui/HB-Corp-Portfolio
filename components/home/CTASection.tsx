@@ -19,7 +19,7 @@ export default function CTASection() {
         className="absolute inset-0 pointer-events-none"
         style={{
           backgroundImage:
-            "radial-gradient(circle, rgba(200,168,75,0.12) 1px, transparent 1px)",
+            "radial-gradient(circle, rgba(201,168,76,0.12) 1px, transparent 1px)",
           backgroundSize: "48px 48px",
         }}
       />
@@ -28,7 +28,7 @@ export default function CTASection() {
         className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] rounded-full pointer-events-none"
         style={{
           background:
-            "radial-gradient(circle, rgba(200,168,75,0.06) 0%, transparent 70%)",
+            "radial-gradient(circle, rgba(201,168,76,0.06) 0%, transparent 70%)",
         }}
       />
 

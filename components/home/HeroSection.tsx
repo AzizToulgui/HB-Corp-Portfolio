@@ -15,7 +15,7 @@ export default function HeroSection() {
     <section className="relative min-h-screen flex flex-col justify-center overflow-hidden">
       {/* Hacker rain — gold tinted at readable opacity */}
       <div className="absolute inset-0 pointer-events-none opacity-30">
-        <HackerBackground color="#c8a84b" fontSize={13} speed={0.7} />
+        <HackerBackground color="#c9a84c" fontSize={13} speed={0.7} />
       </div>
 
       {/* Dot grid on top for depth */}
@@ -23,7 +23,7 @@ export default function HeroSection() {
         className="absolute inset-0 pointer-events-none"
         style={{
           backgroundImage:
-            "radial-gradient(circle, rgba(200,168,75,0.18) 1px, transparent 1px)",
+            "radial-gradient(circle, rgba(201,168,76,0.18) 1px, transparent 1px)",
           backgroundSize: "52px 52px",
           animation: "bg-pulse 6s ease-in-out infinite",
         }}
@@ -34,7 +34,7 @@ export default function HeroSection() {
         className="absolute inset-0 pointer-events-none"
         style={{
           background:
-            "radial-gradient(ellipse 60% 70% at 50% 50%, transparent 30%, rgba(13,13,15,0.75) 100%)",
+            "radial-gradient(ellipse 60% 70% at 50% 50%, transparent 30%, rgba(26,26,26,0.75) 100%)",
         }}
       />
 

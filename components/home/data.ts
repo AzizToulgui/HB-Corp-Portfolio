@@ -81,7 +81,7 @@ export const PROJECTS: Project[] = [
     client: "Meridian Capital",
     year: "2024",
     stack: ["Go", "React", "AWS"],
-    accent: "#c8a84b",
+    accent: "#c9a84c",
   },
   {
     name: "Logistics OS",
@@ -109,7 +109,7 @@ export const PROJECTS: Project[] = [
     client: "Vantage Brands",
     year: "2022",
     stack: ["Rust", "React", "GCP"],
-    accent: "#c8a84b",
+    accent: "#c9a84c",
   },
 ];
 
