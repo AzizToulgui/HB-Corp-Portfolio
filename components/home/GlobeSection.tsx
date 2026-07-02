@@ -75,7 +75,7 @@ export default function GlobeSection() {
                   markers={markers}
                   arcs={arcs}
                   dark={1}
-                  mapBrightness={6}
+                  mapBrightness={32}
                   baseColor={[0.055, 0.055, 0.063]}
                   markerColor={[0.784, 0.659, 0.294]}
                   arcColor={[0.784, 0.659, 0.294]}
