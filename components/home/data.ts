@@ -9,14 +9,6 @@ export interface Service {
   title: string;
   desc: string;
 }
-export interface Project {
-  name: string;
-  client: string;
-  year: string;
-  stack: string[];
-  accent: string;
-}
-
 export const COUNTRIES: Country[] = [
   { name: "United States", code: "USA", lat: 38.9, lon: -77.0 },
   { name: "United Kingdom", code: "UK", lat: 51.5, lon: -0.1 },
@@ -30,21 +22,6 @@ export const COUNTRIES: Country[] = [
   { name: "India", code: "IN", lat: 28.6, lon: 77.2 },
   { name: "Singapore", code: "SG", lat: 1.4, lon: 103.8 },
   { name: "South Africa", code: "ZA", lat: -25.7, lon: 28.2 },
-];
-
-export const CONNECTIONS: Array<[number, number]> = [
-  [0, 8],
-  [0, 1],
-  [0, 6],
-  [1, 2],
-  [1, 3],
-  [2, 7],
-  [7, 9],
-  [9, 10],
-  [10, 4],
-  [4, 5],
-  [3, 11],
-  [2, 11],
 ];
 
 export const SERVICES: Service[] = [
@@ -72,44 +49,6 @@ export const SERVICES: Service[] = [
     n: "05",
     title: "UX & Design Systems",
     desc: "Interfaces so intuitive and precise that users never want to leave.",
-  },
-];
-
-export const PROJECTS: Project[] = [
-  {
-    name: "FinCore Platform",
-    client: "Meridian Capital",
-    year: "2024",
-    stack: ["Go", "React", "AWS"],
-    accent: "#c9a84c",
-  },
-  {
-    name: "Logistics OS",
-    client: "Atlas Freight",
-    year: "2024",
-    stack: ["Node.js", "Vue", "GCP"],
-    accent: "#8a7340",
-  },
-  {
-    name: "HealthAI Portal",
-    client: "NovaMed Group",
-    year: "2023",
-    stack: ["Python", "FastAPI", "Azure"],
-    accent: "#e5c97a",
-  },
-  {
-    name: "RealEstate Nexus",
-    client: "Pinnacle Homes",
-    year: "2023",
-    stack: ["Next.js", "Postgres", "AWS"],
-    accent: "#a08830",
-  },
-  {
-    name: "RetailSync Engine",
-    client: "Vantage Brands",
-    year: "2022",
-    stack: ["Rust", "React", "GCP"],
-    accent: "#c9a84c",
   },
 ];
 

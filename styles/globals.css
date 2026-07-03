@@ -142,3 +142,115 @@
     transform: translateX(-50%);
   }
 }
+
+/* ── Aurora hero background ── */
+@keyframes rise {
+  0% {
+    transform: translateY(100%);
+    opacity: 0;
+  }
+  8% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+}
+
+@keyframes fade {
+  0%,
+  100% {
+    opacity: 0;
+  }
+  5%,
+  80% {
+    opacity: 1;
+  }
+}
+
+@keyframes floorGlow {
+  0%,
+  100% {
+    transform: translateX(-50%) scale(0.95);
+    opacity: 0.85;
+  }
+  50% {
+    transform: translateX(-50%) scale(1.08);
+    opacity: 1;
+  }
+}
+
+@keyframes mainGlow {
+  from {
+    opacity: 0.75;
+    filter: blur(20px);
+  }
+  to {
+    opacity: 1;
+    filter: blur(10px);
+  }
+}
+
+.scene {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.aurora-floor {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 220%;
+  height: 280px;
+  background: radial-gradient(
+    ellipse 60% 100% at 50% 100%,
+    rgba(201, 168, 76, 0.45),
+    rgba(201, 168, 76, 0.12),
+    transparent
+  );
+  animation: floorGlow 4s ease-in-out infinite;
+}
+
+.aurora-column {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 6px;
+  height: 80%;
+  background: linear-gradient(
+    to top,
+    rgba(201, 168, 76, 0.9),
+    rgba(230, 202, 123, 0.5),
+    transparent
+  );
+  filter: blur(14px);
+  animation: mainGlow 3s ease-in-out infinite alternate;
+}
+
+.light-stream-container {
+  position: absolute;
+  inset: 0;
+}
+
+.light-beam {
+  position: absolute;
+  bottom: 0;
+  height: 100%;
+  background: linear-gradient(
+    to top,
+    rgba(201, 168, 76, 0.85),
+    rgba(230, 202, 123, 0.45),
+    rgba(201, 168, 76, 0.1),
+    transparent
+  );
+  border-radius: 50% 50% 0 0 / 12% 12% 0 0;
+  animation-name: rise, fade;
+  animation-timing-function: linear, ease-in-out;
+  animation-iteration-count: infinite;
+  filter: blur(0.5px);
+}
